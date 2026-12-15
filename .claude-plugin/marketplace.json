@@ -1,0 +1,5 @@
+{
+  "name": "pr-pleureuses",
+  "owner": { "name": "NomisNitrof" },
+  "plugins": [{ "name": "pr-pleureuses", "source": "./" }]
+}

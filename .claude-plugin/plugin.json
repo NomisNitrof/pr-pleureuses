@@ -1,0 +1,1 @@
+{ "name": "pr-pleureuses", "version": "0.1.0", "description": "Panneau de mes PR GitHub ouvertes, avec un visage qui pleure de plus en plus à mesure qu'elles vieillissent", "types": "./types/index.d.ts" }
