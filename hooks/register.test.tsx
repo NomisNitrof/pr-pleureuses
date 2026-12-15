@@ -1,6 +1,6 @@
 import { expect, test } from 'claude-code/testing'
 
-import { palier } from './register'
+import { palier, portrait } from './visages'
 
 const PANE = {
   plugin: 'pr-pleureuses',
@@ -18,7 +18,16 @@ const NOW = Date.parse('2026-12-15T12:00:00Z')
 test('le visage passe du sourire à l\'hystérie', () => {
   expect(palier(0).visage)!.toBe('😄')
   expect(palier(12).visage)!.toBe('😢')
-  expect(palier(29.9).visage)!.toBe('😫')
+  expect(palier(29.9).visage)!.toBe('🫠')
+  const indices = Array.from({ length: 31 }, (_, j) => j)
+  for (const j of indices) {
+    expect(palier(j).jours)!.toBe(j)
+    expect(palier(j + 0.99999).jours)!.toBe(j)
+  }
+  expect(new Set(indices.map(j => palier(j).visage)).size)!.toBe(31)
+  expect(new Set(indices.map(portrait)).size)!.toBe(31)
+  expect(palier(-1).jours)!.toBe(0)
+  expect(palier(365).jours)!.toBe(30)
   expect(palier(31).mot)!.toBe('AAAAAAH HYSTÉRIQUE')
 })
 
@@ -40,7 +49,11 @@ test('une PR fraîche sourit, une PR d\'un mois hurle, partout', async ($, on) =
   for (const surface of ['terminal', 'desktop', 'vscode', 'mobile'] as const) {
     const ui = await $.ui.mount({ ...PANE, surface })
     expect(await ui.find({ type: 'Text', text: /HYSTÉRIQUE/ })).toBeDefined()
-    expect(await ui.find({ type: 'Text', text: /😄/ })).toBeDefined()
+    if (surface === 'terminal') {
+      expect(await ui.find({ type: 'Text', text: /😄/ })).toBeDefined()
+    } else {
+      expect(await ui.find({ type: 'Svg' })).toBeDefined()
+    }
     await ui.unmount()
   }
 })

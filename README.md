@@ -2,7 +2,11 @@
 
 Un mod Claude Code qui ouvre, en marge droite, un panneau listant vos pull requests GitHub ouvertes (tous dépôts confondus, via `gh search prs --author @me`). Chaque PR a un visage qui sourit à sa création et se met graduellement à pleurer avec le temps, jusqu'à l'hystérie complète après un mois :
 
-😄 → 🙂 → 😕 → 🥺 → 😢 → 😭 → 😫 → 😱😭🤯 **AAAAAAH HYSTÉRIQUE**
+**31 expressions de J0 à J30.** Le visage change à chaque tranche de 24 h depuis la création, au prochain rendu. Après 30 jours, il reste hystérique.
+
+Desktop, VS Code et mobile affichent un portrait vectoriel de 36 px. Le terminal affiche un émoji par jour, selon la police installée.
+
+![Progression des expressions de J0 à J30](docs/visages.svg)
 
 La liste se relit toutes les 10 minutes (bouton ↻ pour forcer). La commande `/pr-pleureuses` rouvre le panneau.
 
