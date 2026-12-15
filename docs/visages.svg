@@ -1,0 +1,592 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420"><rect width="720" height="420" rx="18" fill="#192133"/><g transform="translate(13 8)">
+  <defs><radialGradient id="p0" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,221,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p0)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 34 Q32 48 43 34 Q32 65 21 34Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 16 Q18 10 26 18" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6" ry="7" fill="white"/>
+    <circle cx="22" cy="26" r="4" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 16 Q18 10 26 18" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6" ry="7" fill="white"/>
+    <circle cx="22" cy="26" r="4" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J0</text></g>
+<g transform="translate(103 8)">
+  <defs><radialGradient id="p1" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,217,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p1)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 34.5 Q32 47.166666666666664 43 34.5 Q32 61.33333333333333 21 34.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 16.166666666666664 Q18 10 26 17.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.066666666666666" ry="7.066666666666666" fill="white"/>
+    <circle cx="22" cy="26" r="4.066666666666666" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 16.166666666666664 Q18 10 26 17.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.066666666666666" ry="7.066666666666666" fill="white"/>
+    <circle cx="22" cy="26" r="4.066666666666666" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J1</text></g>
+<g transform="translate(193 8)">
+  <defs><radialGradient id="p2" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,213,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p2)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 35 Q32 46.333333333333336 43 35 Q32 57.66666666666667 21 35Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 16.333333333333336 Q18 10 26 17.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.133333333333334" ry="7.133333333333334" fill="white"/>
+    <circle cx="22" cy="26" r="4.133333333333334" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 16.333333333333336 Q18 10 26 17.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.133333333333334" ry="7.133333333333334" fill="white"/>
+    <circle cx="22" cy="26" r="4.133333333333334" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J2</text></g>
+<g transform="translate(283 8)">
+  <defs><radialGradient id="p3" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,209,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p3)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 35.5 Q32 45.5 43 35.5 Q32 54 21 35.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 16.5 Q18 10 26 17" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.2" ry="7.2" fill="white"/>
+    <circle cx="22" cy="26" r="4.2" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 16.5 Q18 10 26 17" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.2" ry="7.2" fill="white"/>
+    <circle cx="22" cy="26" r="4.2" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J3</text></g>
+<g transform="translate(373 8)">
+  <defs><radialGradient id="p4" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,205,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p4)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 36 Q32 44.666666666666664 43 36 Q32 50.33333333333333 21 36Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 16.666666666666664 Q18 10 26 16.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.266666666666667" ry="7.266666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="4.266666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 16.666666666666664 Q18 10 26 16.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.266666666666667" ry="7.266666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="4.266666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J4</text></g>
+<g transform="translate(463 8)">
+  <defs><radialGradient id="p5" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,201,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p5)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 36.5 Q32 43.833333333333336 43 36.5 Q32 46.66666666666667 21 36.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 16.833333333333336 Q18 10 26 16.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.333333333333333" ry="7.333333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="4.333333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 16.833333333333336 Q18 10 26 16.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.333333333333333" ry="7.333333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="4.333333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J5</text></g>
+<g transform="translate(553 8)">
+  <defs><radialGradient id="p6" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,197,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p6)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 37 Q32 43 43 37 Q32 43 21 37Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 17 Q18 10 26 16" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.4" ry="7.4" fill="white"/>
+    <circle cx="22" cy="26" r="4.4" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 17 Q18 10 26 16" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.4" ry="7.4" fill="white"/>
+    <circle cx="22" cy="26" r="4.4" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J6</text></g>
+<g transform="translate(643 8)">
+  <defs><radialGradient id="p7" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,193,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p7)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 37.5 Q32 42.166666666666664 43 37.5 Q32 42.166666666666664 21 37.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 17.166666666666668 Q18 10 26 15.666666666666666" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.466666666666667" ry="7.466666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="4.466666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 17.166666666666668 Q18 10 26 15.666666666666666" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.466666666666667" ry="7.466666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="4.466666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J7</text></g>
+<g transform="translate(13 112)">
+  <defs><radialGradient id="p8" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,189,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p8)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 38 Q32 41.333333333333336 43 38 Q32 41.333333333333336 21 38Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 17.333333333333332 Q18 10 26 15.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.533333333333333" ry="7.533333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="4.533333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 17.333333333333332 Q18 10 26 15.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.533333333333333" ry="7.533333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="4.533333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J8</text></g>
+<g transform="translate(103 112)">
+  <defs><radialGradient id="p9" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,185,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p9)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 38.5 Q32 40.5 43 38.5 Q32 40.5 21 38.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 17.5 Q18 10 26 15" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.6" ry="7.6" fill="white"/>
+    <circle cx="22" cy="26" r="4.6" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 17.5 Q18 10 26 15" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.6" ry="7.6" fill="white"/>
+    <circle cx="22" cy="26" r="4.6" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J9</text></g>
+<g transform="translate(193 112)">
+  <defs><radialGradient id="p10" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,181,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p10)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 39 Q32 39.66666666666667 43 39 Q32 39.66666666666667 21 39Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 17.666666666666664 Q18 10 26 14.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.666666666666667" ry="7.666666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="4.666666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 17.666666666666664 Q18 10 26 14.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.666666666666667" ry="7.666666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="4.666666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J10</text></g>
+<g transform="translate(283 112)">
+  <defs><radialGradient id="p11" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,177,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p11)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 39.5 Q32 38.833333333333336 43 39.5 Q32 38.833333333333336 21 39.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 17.833333333333332 Q18 10 26 14.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.733333333333333" ry="7.733333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="4.733333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <g transform="translate(64 0) scale(-1 1)"><path d="M12 17.833333333333332 Q18 10 26 14.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.733333333333333" ry="7.733333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="4.733333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J11</text></g>
+<g transform="translate(373 112)">
+  <defs><radialGradient id="p12" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,173,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p12)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 40 Q32 38 43 40 Q32 38 21 40Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 18 Q18 10 26 14" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.8" ry="7.8" fill="white"/>
+    <circle cx="22" cy="26" r="4.8" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 35 Q17 42 14 35Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v1" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 18 Q18 10 26 14" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.8" ry="7.8" fill="white"/>
+    <circle cx="22" cy="26" r="4.8" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J12</text></g>
+<g transform="translate(463 112)">
+  <defs><radialGradient id="p13" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,169,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p13)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 40.5 Q32 37.166666666666664 43 40.5 Q32 37.166666666666664 21 40.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 18.166666666666668 Q18 10 26 13.666666666666666" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.866666666666667" ry="7.866666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="4.866666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 36.5 Q17 43.5 14 36.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v2.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 18.166666666666668 Q18 10 26 13.666666666666666" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.866666666666667" ry="7.866666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="4.866666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J13</text></g>
+<g transform="translate(553 112)">
+  <defs><radialGradient id="p14" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,165,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p14)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 41 Q32 36.333333333333336 43 41 Q32 36.333333333333336 21 41Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 18.333333333333336 Q18 10 26 13.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.933333333333334" ry="7.933333333333334" fill="white"/>
+    <circle cx="22" cy="26" r="4.933333333333334" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 38 Q17 45 14 38Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v4" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 18.333333333333336 Q18 10 26 13.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="6.933333333333334" ry="7.933333333333334" fill="white"/>
+    <circle cx="22" cy="26" r="4.933333333333334" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J14</text></g>
+<g transform="translate(643 112)">
+  <defs><radialGradient id="p15" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,161,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p15)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 41.5 Q32 35.5 43 41.5 Q32 38.125 21 41.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 18.5 Q18 10 26 13" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7" ry="8" fill="white"/>
+    <circle cx="22" cy="26" r="5" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 39.5 Q17 46.5 14 39.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v5.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 18.5 Q18 10 26 13" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7" ry="8" fill="white"/>
+    <circle cx="22" cy="26" r="5" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    </g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J15</text></g>
+<g transform="translate(13 216)">
+  <defs><radialGradient id="p16" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,157,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p16)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 42 Q32 34.666666666666664 43 42 Q32 39.916666666666664 21 42Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 18.666666666666664 Q18 10 26 12.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.066666666666666" ry="8.066666666666666" fill="white"/>
+    <circle cx="22" cy="26" r="5.066666666666666" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 41 Q17 48 14 41Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v7" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 18.666666666666664 Q18 10 26 12.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.066666666666666" ry="8.066666666666666" fill="white"/>
+    <circle cx="22" cy="26" r="5.066666666666666" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 35 Q17 42 14 35Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v1" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J16</text></g>
+<g transform="translate(103 216)">
+  <defs><radialGradient id="p17" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,153,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p17)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 42.5 Q32 33.833333333333336 43 42.5 Q32 41.708333333333336 21 42.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 18.833333333333332 Q18 10 26 12.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.133333333333333" ry="8.133333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="5.133333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 42.5 Q17 49.5 14 42.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v8.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 18.833333333333332 Q18 10 26 12.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.133333333333333" ry="8.133333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="5.133333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 36.5 Q17 43.5 14 36.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v2.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J17</text></g>
+<g transform="translate(193 216)">
+  <defs><radialGradient id="p18" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,149,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p18)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 43 Q32 33 43 43 Q32 43.5 21 43Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 19 Q18 10 26 12" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.2" ry="8.2" fill="white"/>
+    <circle cx="22" cy="26" r="5.2" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 44 Q17 51 14 44Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v10" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 19 Q18 10 26 12" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.2" ry="8.2" fill="white"/>
+    <circle cx="22" cy="26" r="5.2" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 38 Q17 45 14 38Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v4" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J18</text></g>
+<g transform="translate(283 216)">
+  <defs><radialGradient id="p19" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,145,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p19)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 43.5 Q32 32.16666666666667 43 43.5 Q32 45.29166666666667 21 43.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 19.166666666666664 Q18 10 26 11.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.266666666666667" ry="8.266666666666666" fill="white"/>
+    <circle cx="22" cy="26" r="5.266666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 45.5 Q17 52.5 14 45.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v11.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 19.166666666666664 Q18 10 26 11.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.266666666666667" ry="8.266666666666666" fill="white"/>
+    <circle cx="22" cy="26" r="5.266666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 39.5 Q17 46.5 14 39.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v5.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J19</text></g>
+<g transform="translate(373 216)">
+  <defs><radialGradient id="p20" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,141,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p20)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 44 Q32 31.333333333333336 43 44 Q32 47.083333333333336 21 44Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 19.333333333333332 Q18 10 26 11.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.333333333333333" ry="8.333333333333332" fill="white"/>
+    <circle cx="22" cy="26" r="5.333333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 47 Q17 54 14 47Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v13" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 19.333333333333332 Q18 10 26 11.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.333333333333333" ry="8.333333333333332" fill="white"/>
+    <circle cx="22" cy="26" r="5.333333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 41 Q17 48 14 41Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v7" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J20</text></g>
+<g transform="translate(463 216)">
+  <defs><radialGradient id="p21" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,137,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p21)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 44.5 Q32 30.5 43 44.5 Q32 48.875 21 44.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 19.5 Q18 10 26 11" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.4" ry="8.4" fill="white"/>
+    <circle cx="22" cy="26" r="5.4" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 48.5 Q17 55.5 14 48.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v14.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 19.5 Q18 10 26 11" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.4" ry="8.4" fill="white"/>
+    <circle cx="22" cy="26" r="5.4" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 42.5 Q17 49.5 14 42.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v8.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J21</text></g>
+<g transform="translate(553 216)">
+  <defs><radialGradient id="p22" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,133,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p22)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 45 Q32 29.666666666666668 43 45 Q32 50.66666666666667 21 45Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 19.666666666666664 Q18 10 26 10.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.466666666666667" ry="8.466666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="5.466666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 50 Q17 57 14 50Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v16" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 19.666666666666664 Q18 10 26 10.666666666666668" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.466666666666667" ry="8.466666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="5.466666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 44 Q17 51 14 44Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v10" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J22</text></g>
+<g transform="translate(643 216)">
+  <defs><radialGradient id="p23" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,129,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p23)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 45.5 Q32 28.833333333333332 43 45.5 Q32 52.45833333333333 21 45.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 19.833333333333336 Q18 10 26 10.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.533333333333333" ry="8.533333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="5.533333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 51.5 Q17 58.5 14 51.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v17.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 19.833333333333336 Q18 10 26 10.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.533333333333333" ry="8.533333333333333" fill="white"/>
+    <circle cx="22" cy="26" r="5.533333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 45.5 Q17 52.5 14 45.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v11.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J23</text></g>
+<g transform="translate(13 320)">
+  <defs><radialGradient id="p24" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,125,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p24)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 46 Q32 28 43 46 Q32 54.25 21 46Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  
+  <path d="M12 20 Q18 10 26 10" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.6" ry="8.6" fill="white"/>
+    <circle cx="22" cy="26" r="5.6" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 53 Q17 60 14 53Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v19" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 20 Q18 10 26 10" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.6" ry="8.6" fill="white"/>
+    <circle cx="22" cy="26" r="5.6" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 47 Q17 54 14 47Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v13" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J24</text></g>
+<g transform="translate(103 320)">
+  <defs><radialGradient id="p25" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,121,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p25)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 46.5 Q32 27.166666666666664 43 46.5 Q32 56.041666666666664 21 46.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  <ellipse cx="32" cy="49" rx="6" ry="2.5" fill="#ff7081"/>
+  <path d="M12 20.166666666666668 Q18 10 26 9.666666666666666" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.666666666666667" ry="8.666666666666668" fill="white"/>
+    <circle cx="22" cy="26" r="5.666666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 54 Q17 61 14 54Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v20" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 20.166666666666668 Q18 10 26 9.666666666666666" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.666666666666667" ry="8.666666666666668" fill="white"/>
+    <circle cx="22" cy="26" r="5.666666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 48.5 Q17 55.5 14 48.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v14.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J25</text></g>
+<g transform="translate(193 320)">
+  <defs><radialGradient id="p26" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,117,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p26)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 47 Q32 26.333333333333332 43 47 Q32 57.83333333333333 21 47Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  <ellipse cx="32" cy="49" rx="6" ry="2.5" fill="#ff7081"/>
+  <path d="M12 20.333333333333336 Q18 10 26 9.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.733333333333333" ry="8.733333333333334" fill="white"/>
+    <circle cx="22" cy="26" r="5.733333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 54 Q17 61 14 54Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v20" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 20.333333333333336 Q18 10 26 9.333333333333332" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.733333333333333" ry="8.733333333333334" fill="white"/>
+    <circle cx="22" cy="26" r="5.733333333333333" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 50 Q17 57 14 50Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v16" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J26</text></g>
+<g transform="translate(283 320)">
+  <defs><radialGradient id="p27" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,113,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p27)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 47.5 Q32 25.5 43 47.5 Q32 59.625 21 47.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  <ellipse cx="32" cy="49" rx="6" ry="2.5" fill="#ff7081"/>
+  <path d="M12 20.5 Q18 10 26 9" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.8" ry="8.8" fill="white"/>
+    <circle cx="22" cy="26" r="5.8" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 54 Q17 61 14 54Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v20" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 20.5 Q18 10 26 9" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.8" ry="8.8" fill="white"/>
+    <circle cx="22" cy="26" r="5.8" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 51.5 Q17 58.5 14 51.5Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v17.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J27</text></g>
+<g transform="translate(373 320)">
+  <defs><radialGradient id="p28" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,109,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p28)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 48 Q32 24.666666666666668 43 48 Q32 61.41666666666667 21 48Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  <ellipse cx="32" cy="49" rx="6" ry="2.5" fill="#ff7081"/>
+  <path d="M12 20.666666666666668 Q18 10 26 8.666666666666666" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.866666666666667" ry="8.866666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="5.866666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 54 Q17 61 14 54Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v20" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 20.666666666666668 Q18 10 26 8.666666666666666" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.866666666666667" ry="8.866666666666667" fill="white"/>
+    <circle cx="22" cy="26" r="5.866666666666667" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 53 Q17 60 14 53Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v19" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J28</text></g>
+<g transform="translate(463 320)">
+  <defs><radialGradient id="p29" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,105,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p29)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 48.5 Q32 23.833333333333332 43 48.5 Q32 63.20833333333333 21 48.5Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  <ellipse cx="32" cy="49" rx="6" ry="2.5" fill="#ff7081"/>
+  <path d="M12 20.833333333333332 Q18 10 26 8.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.933333333333334" ry="8.933333333333334" fill="white"/>
+    <circle cx="22" cy="26" r="5.933333333333334" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 54 Q17 61 14 54Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v20" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 20.833333333333332 Q18 10 26 8.333333333333334" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="7.933333333333334" ry="8.933333333333334" fill="white"/>
+    <circle cx="22" cy="26" r="5.933333333333334" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 54 Q17 61 14 54Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v20" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J29</text></g>
+<g transform="translate(553 320)">
+  <defs><radialGradient id="p30" cx="42%" cy="30%" r="72%">
+  <stop stop-color="#fff7ad"/><stop offset=".64" stop-color="rgb(255,101,61)"/><stop offset="1" stop-color="#ed6338"/>
+  </radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#p30)" stroke="#ab442b" stroke-width="2"/>
+  <path d="M19 8 Q28 3 37 6" stroke="#fff9d2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M21 49 Q32 23 43 49 Q32 65 21 49Z" stroke="#402036" stroke-width="3.5" stroke-linejoin="round" fill="#402036"/>
+  <ellipse cx="32" cy="49" rx="6" ry="2.5" fill="#ff7081"/>
+  <path d="M12 21 Q18 10 26 8" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="8" ry="9" fill="white"/>
+    <circle cx="22" cy="26" r="6" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 54 Q17 61 14 54Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v20" stroke="white" stroke-width="1.8" stroke-linecap="round"/><g transform="translate(64 0) scale(-1 1)"><path d="M12 21 Q18 10 26 8" stroke="#402036" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="21" cy="26" rx="8" ry="9" fill="white"/>
+    <circle cx="22" cy="26" r="6" fill="#402036"/>
+    <circle cx="20.5" cy="24" r="2" fill="white"/>
+    <path d="M14 31 Q19 33 23 31 L21 54 Q17 61 14 54Z" fill="#50d9ff" stroke="#1375bb" stroke-width="1.2"/>
+    <path d="M16 34 v20" stroke="white" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="32" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f5f6ff">J30</text></g></svg>

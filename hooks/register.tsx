@@ -1,6 +1,7 @@
 import { atom, read, update } from 'claude-code'
 import type { EngineInterface, Register } from 'claude-code'
 
+import { palier, portrait } from './visages'
 import type { Etat, Pr } from '../types'
 
 const PANE = 'pr-pleureuses'
@@ -13,24 +14,6 @@ const etat = atom(
   { prs: [], luA: 0 } as Etat,
   { shape: 'etat-1' },
 )
-
-// Du sourire à l'hystérie : chaque palier dit l'âge à partir duquel il s'applique.
-const PALIERS: { jours: number; visage: string; mot: string }[] = [
-  { jours: 0, visage: '😄', mot: 'toute neuve' },
-  { jours: 1, visage: '🙂', mot: 'encore fraîche' },
-  { jours: 3, visage: '😕', mot: 'ça commence…' },
-  { jours: 6, visage: '🥺', mot: 'regarde-moi' },
-  { jours: 10, visage: '😢', mot: 'une larme' },
-  { jours: 15, visage: '😭', mot: 'sanglots' },
-  { jours: 22, visage: '😫', mot: 'à bout' },
-  { jours: 30, visage: '😱😭🤯', mot: 'AAAAAAH HYSTÉRIQUE' },
-]
-
-export function palier(ageJours: number) {
-  let choisi = PALIERS[0]!
-  for (const p of PALIERS) if (ageJours >= p.jours) choisi = p
-  return choisi
-}
 
 function age(ms: number): string {
   const j = Math.floor(ms / JOUR)
@@ -86,6 +69,7 @@ export const register: Register = on => {
 
   on('ui.render', { component: 'Pane', requestId: PANE }, async ($, e) => {
     const { Box, Text, Link, Button } = $.ui.resolve(e)
+    const Svg = e.surface === 'terminal' ? null : $.ui.resolve(e).Svg
     const v = await read($, etat)
     const maintenant = await $.clock.now()
     const larg = Math.max(20, (e.props.bodyColumns ?? 40) - 6)
@@ -106,10 +90,12 @@ export const register: Register = on => {
           const titre = pr.title.length > larg ? pr.title.slice(0, larg - 1) + '…' : pr.title
           return (
             <Box key={pr.url} flexDirection="column" marginTop={1}>
-              <Text>
-                {p.visage} <Text bold={p.jours >= 30} color={p.jours >= 30 ? 'red' : undefined}>{p.mot}</Text>
+              <Box flexDirection="row" alignItems="center">
+                {Svg ? <Svg width={36} height={36} source={portrait(p.jours)} alt={p.mot} /> : <Text>{p.visage}</Text>}
+                <Text> <Text bold={p.jours >= 30} color={p.jours >= 30 ? 'red' : undefined}>{p.mot}</Text>
                 <Text dimColor> · {age(ms)}</Text>
-              </Text>
+                </Text>
+              </Box>
               <Link href={pr.url}>{`${pr.repo} #${pr.number}${pr.isDraft ? ' (brouillon)' : ''}`}</Link>
               <Text dimColor>{titre}</Text>
             </Box>
